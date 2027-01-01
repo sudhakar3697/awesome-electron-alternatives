@@ -328,6 +328,7 @@ _You can click of the license badges to learn more, try it out on this one:_
 |[Slint](https://github.com/slint-ui/slint)|Declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.|[![License](https://img.shields.io/badge/License-GPL_v3-blue.svg)](https://github.com/slint-ui/slint?tab=GPL-3.0-1-ov-file)|
 | [Makepad](https://github.com/makepad/makepad) | Rust UI framework for building cross-platform apps for web, desktop, and mobile. | [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/makepad/makepad?tab=MIT-1-ov-file) |
 |[Iced](https://github.com/iced-rs/iced)|A cross-platform GUI library for Rust, inspired by Elm.|[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/iced-rs/iced/blob/master/LICENSE)|
+|[Floem](https://github.com/lapce/floem)|A native Rust UI library with fine-grained reactivity, developed for the Lapce code editor.|[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/lapce/floem/blob/main/LICENSE)|
 | [Are we GUI yet?](https://areweguiyet.com/)  | The state of building user interfaces in Rust. A collection of gui frameworks and libraries in rust. | ---                                                                                                                                                                                                                                                                  |
 
 ### V
