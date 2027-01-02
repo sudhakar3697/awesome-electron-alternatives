@@ -101,6 +101,7 @@ _You can click of the license badges to learn more, try it out on this one:_
 | [lorca](https://github.com/zserge/lorca)   | Build cross-platform modern desktop apps in Go + HTML5.                                                        | [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/zserge/lorca?tab=MIT-1-ov-file)             |
 | [wails](https://github.com/wailsapp/wails) | Create beautiful applications using Go.                                                                        | [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/wailsapp/wails?tab=MIT-1-ov-file)           |
 | [muon](https://github.com/ImVexed/muon)    | Lightweight alternative to Electron written in Golang in about ~300 LoC, using Ultralight instead of Chromium. | [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/ImVexed/muon?tab=MIT-1-ov-file)\*           |
+| [Gio](https://gioui.org/) | Immediate mode GUI in Go for Android, iOS, macOS, Linux, Windows and Web. | [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/gioui/gio?tab=MIT-1-ov-file) |
 | [Fyne](https://github.com/fyne-io/fyne)    | Cross-platform GUI toolkit in Go inspired by Material Design.                                                  | [![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](https://github.com/fyne-io/fyne?tab=License-1-ov-file) |
 
 \* Unmaintained
